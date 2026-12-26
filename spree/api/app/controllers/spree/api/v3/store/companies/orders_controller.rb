@@ -6,6 +6,8 @@ module Spree
           # Completed purchases across the node's subtree: everyone's with
           # `read_company_orders`, the caller's own otherwise.
           class OrdersController < BaseController
+            renders_receipts!
+
             protected
 
             def model_class
